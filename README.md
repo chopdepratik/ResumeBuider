@@ -13,6 +13,7 @@ Features
     7.Secure random password generation for LinkedIn users
 
 Tech Stack
+
     1.Node.js & Express.js – Backend framework
     2.MongoDB & Mongoose – Database
     3.JWT – Authentication
@@ -78,15 +79,16 @@ Workflow Overview
 
 Future Enhancements
 
-Integrate with external platforms: courses, hackathons, internships.
+    1.Integrate with external platforms: courses, hackathons, internships.
 
-Fetch and auto-update resume sections from LinkedIn (paid plan required).
+    2.Fetch and auto-update resume sections from LinkedIn (paid plan required).
 
-Add role-based access for multiple types of users.
+    3.Add role-based access for multiple types of users.
 
-Enable resume versioning and export to PDF.
+    4.Enable resume versioning and export to PDF.
 
 Enviroment Variables
+
     PORT=5000
     MONGOURL=mongodb://127.0.0.1/resume_generate
     JWT_SECRET=<your_jwt_secret>
